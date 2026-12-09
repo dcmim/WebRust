@@ -1,0 +1,6 @@
+{
+  "name": "WebRust",
+  "description": "A pure JavaScript Rust execution engine with Browser Web Worker and Node worker_threads support for printing and Rust data types.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
